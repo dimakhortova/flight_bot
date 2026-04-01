@@ -1,0 +1,12 @@
+{
+  "plugins": {
+    "superpowers": {
+      "enabled": true
+    }
+  },
+  "files.exclude": {
+    "venv": true,
+    ".gitignore": true,
+    ".cursorignore": true
+  }
+}
